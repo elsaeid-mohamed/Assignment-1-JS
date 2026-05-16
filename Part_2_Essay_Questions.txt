@@ -1,0 +1,29 @@
+//===============================================
+// Part 2 : Essay Questions
+// ==============================================
+
+// Q1: forEach vs for...of
+// forEach => only works with arrays, no break allowed
+// for...of => works with any iterable (array, string, map), break works
+// =======================================================================
+
+//Q2: Hoisting & TDZ
+// Hoisting => var and functions move to the top automatically
+// TDZ => let and const exist but can't be used before declaration
+// =======================================================================
+
+// Q3: == vs ===
+// == => compares values only, converts types automatically
+// === => compares values AND types, no conversion
+// =======================================================================
+
+// Q4: try-catch in async
+// try => runs the code
+// catch => catches any error if something goes wrong
+// In async, errors happen silently without it
+// =======================================================================
+
+// Q5: Type Conversion vs Coercion
+// Conversion => you convert manually on purpose
+// Coercion => JavaScript converts automatically without asking
+// =======================================================================
